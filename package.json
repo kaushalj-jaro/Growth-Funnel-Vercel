@@ -1,0 +1,32 @@
+{
+  "name": "growth-funnel-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "chart.js": "4.4.3",
+    "react-chartjs-2": "5.2.0",
+    "@neondatabase/serverless": "0.9.4"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.19",
+    "postcss": "8.4.39",
+    "tailwindcss": "3.4.6"
+  },
+  "description": "A Next.js rebuild of your Apps Script dashboard. It reads the **exact same Google Sheets, the exact same tabs, and the exact same row-parsing logic** as `Code.gs` — just served by a Next.js API route instead of `google.script.run`, and styled in a white/blue theme instead of dark.",
+  "main": "postcss.config.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

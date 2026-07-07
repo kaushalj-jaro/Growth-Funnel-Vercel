@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #2563eb;
+  --brand-light: #eff6ff;
+}
+
+body {
+  background: #ffffff;
+}
+
+::-webkit-scrollbar { height: 8px; width: 8px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #bfdbfe; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #93c5fd; }
+
+.card {
+  @apply bg-white border border-ink-200 rounded-xl shadow-card;
+}
+
+.card-title {
+  @apply flex items-center gap-2 text-sm font-semibold text-ink-700 px-5 pt-4 pb-2;
+}
+
+.table-wrap {
+  @apply overflow-x-auto rounded-lg border border-ink-100;
+}
+
+table.data-table {
+  @apply w-full text-sm border-collapse;
+}
+
+table.data-table thead th {
+  @apply sticky top-0 bg-brand-50 text-brand-800 text-xs font-semibold uppercase tracking-wide px-3 py-2 text-left cursor-pointer select-none whitespace-nowrap border-b border-brand-100;
+}
+
+table.data-table thead th:hover {
+  @apply bg-brand-100;
+}
+
+table.data-table tbody td {
+  @apply px-3 py-2 border-b border-ink-100 text-ink-700 whitespace-nowrap;
+}
+
+table.data-table tbody tr:hover {
+  @apply bg-brand-50/60;
+}
+
+.pill-btn {
+  @apply px-3 py-1.5 rounded-full text-xs font-medium border transition-colors;
+}
+
+.pill-btn.active {
+  @apply bg-brand-600 text-white border-brand-600;
+}
+
+.pill-btn:not(.active) {
+  @apply bg-white text-ink-600 border-ink-200 hover:border-brand-300 hover:text-brand-700;
+}
+
+.nav-tab {
+  @apply px-4 py-3 text-sm font-medium text-ink-500 border-b-2 border-transparent cursor-pointer whitespace-nowrap transition-colors;
+}
+
+.nav-tab.active {
+  @apply text-brand-700 border-brand-600;
+}
+
+.nav-tab:not(.active):hover {
+  @apply text-brand-600;
+}
